@@ -1,32 +1,22 @@
+// Luan Nguyen
+// CSE355
+// Lab 7 - Extra Credit Lab
+// Dr. Janaka Balasooriya
+// https://canvas.asu.edu/courses/230930/assignments/6716587
 //
 //  MyTravelJournalApp.swift
 //  MyTravelJournal
-//
-//  Created by Luan Thien Nguyen on 11/8/25.
-//
 
 import SwiftUI
 import SwiftData
 
 @main
 struct MyTravelJournalApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
-
-        do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
-        } catch {
-            fatalError("Could not create ModelContainer: \(error)")
-        }
-    }()
-
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CityListView()
         }
-        .modelContainer(sharedModelContainer)
+        // Attach SwiftData persistence
+        .modelContainer(for: City.self)
     }
 }

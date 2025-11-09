@@ -6,8 +6,25 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B3C98A4F2EC023AE004FF542 /* City.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C98A452EC022F5004FF542 /* City.swift */; };
+		B3C98A502EC023B2004FF542 /* CityListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C98A472EC0231E004FF542 /* CityListView.swift */; };
+		B3C98A512EC023B7004FF542 /* CityRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C98A4C2EC02366004FF542 /* CityRowView.swift */; };
+		B3C98A522EC023BA004FF542 /* CityDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C98A4D2EC02375004FF542 /* CityDetailView.swift */; };
+		B3C98A532EC023BD004FF542 /* AddCityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C98A4E2EC02389004FF542 /* AddCityView.swift */; };
+		B3C98A542EC023C1004FF542 /* CityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C98A492EC0233B004FF542 /* CityViewModel.swift */; };
+		B3C98A552EC023C4004FF542 /* ImageHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C98A4B2EC02358004FF542 /* ImageHelpers.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		B3C98A342EC022AE004FF542 /* MyTravelJournal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyTravelJournal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3C98A452EC022F5004FF542 /* City.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = City.swift; sourceTree = "<group>"; };
+		B3C98A472EC0231E004FF542 /* CityListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityListView.swift; sourceTree = "<group>"; };
+		B3C98A492EC0233B004FF542 /* CityViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityViewModel.swift; sourceTree = "<group>"; };
+		B3C98A4B2EC02358004FF542 /* ImageHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageHelpers.swift; sourceTree = "<group>"; };
+		B3C98A4C2EC02366004FF542 /* CityRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityRowView.swift; sourceTree = "<group>"; };
+		B3C98A4D2EC02375004FF542 /* CityDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityDetailView.swift; sourceTree = "<group>"; };
+		B3C98A4E2EC02389004FF542 /* AddCityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCityView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +49,10 @@
 		B3C98A2B2EC022AE004FF542 = {
 			isa = PBXGroup;
 			children = (
+				B3C98A4A2EC0234B004FF542 /* ImageHelpers */,
+				B3C98A482EC02332004FF542 /* ViewModels */,
+				B3C98A462EC02319004FF542 /* Views */,
+				B3C98A442EC022ED004FF542 /* Models */,
 				B3C98A362EC022AE004FF542 /* MyTravelJournal */,
 				B3C98A352EC022AE004FF542 /* Products */,
 			);
@@ -43,6 +64,41 @@
 				B3C98A342EC022AE004FF542 /* MyTravelJournal.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		B3C98A442EC022ED004FF542 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B3C98A452EC022F5004FF542 /* City.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B3C98A462EC02319004FF542 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B3C98A4E2EC02389004FF542 /* AddCityView.swift */,
+				B3C98A4D2EC02375004FF542 /* CityDetailView.swift */,
+				B3C98A4C2EC02366004FF542 /* CityRowView.swift */,
+				B3C98A472EC0231E004FF542 /* CityListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B3C98A482EC02332004FF542 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B3C98A492EC0233B004FF542 /* CityViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		B3C98A4A2EC0234B004FF542 /* ImageHelpers */ = {
+			isa = PBXGroup;
+			children = (
+				B3C98A4B2EC02358004FF542 /* ImageHelpers.swift */,
+			);
+			path = ImageHelpers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,6 +175,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B3C98A512EC023B7004FF542 /* CityRowView.swift in Sources */,
+				B3C98A532EC023BD004FF542 /* AddCityView.swift in Sources */,
+				B3C98A502EC023B2004FF542 /* CityListView.swift in Sources */,
+				B3C98A552EC023C4004FF542 /* ImageHelpers.swift in Sources */,
+				B3C98A4F2EC023AE004FF542 /* City.swift in Sources */,
+				B3C98A542EC023C1004FF542 /* CityViewModel.swift in Sources */,
+				B3C98A522EC023BA004FF542 /* CityDetailView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
